@@ -1,0 +1,64 @@
+N = 243938, duración = 20.328 s, RPM en archivo = 1796 -> 29.9333 Hz
+Verificación: {'err_qr': 2.1343567103855964e-15, 'err_normales': 5.378909449186363e-15, 'err_cholesky_vs_numpy': 3.2312694187019986e-14}
+
+Señal completa: f0 (suma armónica) = 29.93068 Hz, secante = 29.931178 Hz (7 it, 16 eval. de J), bisección = 29.931178 Hz (26 it, 56 eval.), híbrido = 29.931178 Hz (7 it, 18 eval.)
+
+Armónicos (amplitud en unidades del registro):
+   1x    29.931 Hz  A = 2.251e-03
+   2x    59.862 Hz  A = 9.638e-04
+   3x    89.794 Hz  A = 3.094e-03
+   4x   119.725 Hz  A = 4.439e-03
+   5x   149.656 Hz  A = 4.386e-03
+   6x   179.587 Hz  A = 8.730e-04
+   7x   209.518 Hz  A = 2.045e-04
+   8x   239.449 Hz  A = 4.873e-04
+   9x   269.381 Hz  A = 1.547e-04
+  10x   299.312 Hz  A = 6.362e-05
+  11x   329.243 Hz  A = 4.052e-04
+  12x   359.174 Hz  A = 1.590e-02
+  Línea 60 Hz A = 3.156e-03
+  FTF         11.921 Hz  A = 3.106e-05  (0.4 x piso)
+  BSF (2x)   141.081 Hz  A = 1.948e-04  (2.4 x piso)
+  BPFO       107.297 Hz  A = 2.635e-04  (3.3 x piso)
+  BPFI       162.083 Hz  A = 6.012e-04  (7.4 x piso)
+  Piso de ruido (mediana de 40 frecuencias vacías) = 8.08e-05
+  Varianza explicada por el modelo = 3.02 %
+
+Referencias: {'f_tag': 29.933333333333334, 'f_fft_pad_1x': 29.95228295714485, 'f_fft_pad_12x': 29.93127352032074, 'f_fft_sin_pad_1x': 29.958432060605567, 'df_full': 0.049192827685723424}
+  ventana {'i': 0, 'f0': np.float64(29.927083333333496), 'a': np.float64(29.906250000000163), 'b': np.float64(29.947916666666828), 'sec': np.float64(29.931126583549887), 'bis': np.float64(29.931126583561774), 'hib': np.float64(29.931126583549887), 'it_sec': 6, 'it_bis': 29, 'it_hib': 6, 'sec_fuera': False}
+  ventana {'i': 1, 'f0': np.float64(29.937500000000163), 'a': np.float64(29.91666666666683), 'b': np.float64(29.958333333333496), 'sec': np.float64(30.165621936728083), 'bis': np.float64(29.933787512554332), 'hib': np.float64(29.933787512540615), 'it_sec': 9, 'it_bis': 29, 'it_hib': 7, 'sec_fuera': True}
+  ventana {'i': 2, 'f0': np.float64(29.937500000000163), 'a': np.float64(29.91666666666683), 'b': np.float64(29.958333333333496), 'sec': np.float64(29.63755737681348), 'bis': np.float64(29.932651253921765), 'hib': np.float64(29.932651253894015), 'it_sec': 16, 'it_bis': 29, 'it_hib': 7, 'sec_fuera': True}
+  ventana {'i': 3, 'f0': np.float64(29.937500000000163), 'a': np.float64(29.91666666666683), 'b': np.float64(29.958333333333496), 'sec': np.float64(29.96917776333523), 'bis': np.float64(29.93217567420426), 'hib': np.float64(29.932175674191615), 'it_sec': 10, 'it_bis': 29, 'it_hib': 7, 'sec_fuera': True}
+  ventana {'i': 4, 'f0': np.float64(29.927083333333496), 'a': np.float64(29.906250000000163), 'b': np.float64(29.947916666666828), 'sec': np.float64(29.931464039612695), 'bis': np.float64(29.931464039604343), 'hib': np.float64(29.931464039612695), 'it_sec': 6, 'it_bis': 29, 'it_hib': 6, 'sec_fuera': False}
+  ventana {'i': 5, 'f0': np.float64(29.937500000000163), 'a': np.float64(29.91666666666683), 'b': np.float64(29.958333333333496), 'sec': np.float64(30.171767018986266), 'bis': np.float64(29.932333306060336), 'hib': np.float64(29.932333306087052), 'it_sec': 9, 'it_bis': 29, 'it_hib': 7, 'sec_fuera': True}
+  ventana {'i': 6, 'f0': np.float64(29.937500000000163), 'a': np.float64(29.91666666666683), 'b': np.float64(29.958333333333496), 'sec': np.float64(29.804335338841106), 'bis': np.float64(29.93270333805914), 'hib': np.float64(29.9327033380442), 'it_sec': 10, 'it_bis': 29, 'it_hib': 7, 'sec_fuera': True}
+  ventana {'i': 7, 'f0': np.float64(29.927083333333496), 'a': np.float64(29.906250000000163), 'b': np.float64(29.947916666666828), 'sec': np.float64(29.93104771079494), 'bis': np.float64(29.931047710784252), 'hib': np.float64(29.93104771079494), 'it_sec': 6, 'it_bis': 29, 'it_hib': 6, 'sec_fuera': False}
+  ventana {'i': 8, 'f0': np.float64(29.927083333333496), 'a': np.float64(29.906250000000163), 'b': np.float64(29.947916666666828), 'sec': np.float64(29.93201839802963), 'bis': np.float64(29.93201839803579), 'hib': np.float64(29.93201839802963), 'it_sec': 6, 'it_bis': 29, 'it_hib': 6, 'sec_fuera': False}
+  ventana {'i': 9, 'f0': np.float64(29.927083333333496), 'a': np.float64(29.906250000000163), 'b': np.float64(29.947916666666828), 'sec': np.float64(29.932117282733454), 'bis': np.float64(29.932117282762356), 'hib': np.float64(29.932117282733454), 'it_sec': 6, 'it_bis': 29, 'it_hib': 6, 'sec_fuera': False}
+
+Sensibilidad a T:
+  T=  0.25s  df=4.0000  FFT=32.0000  secante=29.11597  |err|=8.15e-01  it=10
+  T=  0.50s  df=2.0000  FFT=34.0000  secante=29.94604  |err|=1.49e-02  it=8
+  T=  1.00s  df=1.0000  FFT=34.0000  secante=29.93321  |err|=2.04e-03  it=7
+  T=  2.00s  df=0.5000  FFT=34.5000  secante=29.93113  |err|=5.14e-05  it=6
+  T=  5.00s  df=0.2000  FFT=34.4000  secante=29.93170  |err|=5.25e-04  it=7
+  T= 10.00s  df=0.1000  FFT=30.0000  secante=29.93119  |err|=1.32e-05  it=7
+  T= 20.33s  df=0.0492  FFT=29.9584  secante=29.93118  |err|=0.00e+00  it=7
+Ventanas de 2 s: {'media': 29.932142509947806, 'desv': 0.0008181237972055129, 'minimo': 29.93104771079494, 'maximo': 29.933787512540615, 'n': 10}
+
+Condicionamiento (modelo con 2x y 60 Hz + frecuencias de falla):
+  T= 0.02s  k(A)=1.10e+16  k(A^TA)=1.21e+32  err QR=7.2e+02  err normales=nan
+  T= 0.05s  k(A)=5.30e+03  k(A^TA)=2.81e+07  err QR=6.2e-13  err normales=8.6e-10
+  T= 0.10s  k(A)=8.81e+01  k(A^TA)=7.76e+03  err QR=1.8e-14  err normales=3.9e-13
+  T= 0.25s  k(A)=3.23e+01  k(A^TA)=1.04e+03  err QR=1.1e-14  err normales=1.3e-14
+  T= 0.50s  k(A)=1.61e+01  k(A^TA)=2.59e+02  err QR=2.2e-15  err normales=1.3e-14
+  T= 1.00s  k(A)=8.07e+00  k(A^TA)=6.51e+01  err QR=2.8e-15  err normales=3.9e-15
+  T= 2.00s  k(A)=4.09e+00  k(A^TA)=1.67e+01  err QR=3.0e-15  err normales=4.0e-15
+  T= 5.00s  k(A)=1.80e+00  k(A^TA)=3.25e+00  err QR=5.4e-15  err normales=2.7e-15
+  T=20.00s  k(A)=1.48e+00  k(A^TA)=2.18e+00  err QR=4.7e-15  err normales=1.3e-14
+
+Costo: {'N': 243938, 'p': 27, 'flops_qr': 355648482.0, 'flops_normales': 177837363.0, 't_qr': 0.7843555389999892, 't_normales': 0.029356860000007146, 't_fft_pad16': 1.2994367649999958}
+Diferencia relativa máx. de amplitudes (diezmada vs original): 0.003171064826499724
+Orden observado secante: [0.2585810249378994, 17.635175550144954, 0.18267575786453488, 10.322864275812424, 1.1615668913937667, 1.8275562529220504]
+
+Listo: figuras/ y resultados_4_5.json
